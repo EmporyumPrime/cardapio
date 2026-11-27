@@ -1,8 +1,8 @@
 /* Emporyum Prime · cardápio: abre rápido nas próximas visitas e funciona com a internet ruim da mesa.
    V muda sozinho a cada montagem (tools/montar.py); não editar à mão. */
-var V = '121f40acb4';
+var V = '1face8bc5a';
 var CACHE = 'ep-cardapio-' + V;
-var CASA = ['./', 'img/logo.webp?v=121f40acb4', 'fonts/cormorant-600.woff2?v=121f40acb4', 'fonts/cormorant-500i.woff2?v=121f40acb4', 'fonts/manrope-500.woff2?v=121f40acb4', 'fonts/manrope-700.woff2?v=121f40acb4', 'img/favicon.png?v=121f40acb4', 'img/adicionais.webp?v=121f40acb4'];
+var CASA = ['./', 'img/logo.webp?v=1face8bc5a', 'fonts/cormorant-600.woff2?v=1face8bc5a', 'fonts/cormorant-500i.woff2?v=1face8bc5a', 'fonts/manrope-500.woff2?v=1face8bc5a', 'fonts/manrope-700.woff2?v=1face8bc5a', 'img/favicon.png?v=1face8bc5a', 'img/adicionais.webp?v=1face8bc5a'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
